@@ -122,3 +122,19 @@ footer a:hover{color:var(--accent)}
 
 /* draggable waveform; vertical swipes still scroll the page on phones */
 .bars{cursor:ew-resize;touch-action:pan-y;user-select:none;-webkit-user-select:none}
+
+/* Work I've Done: hover and keyboard-focus feedback */
+.project{transition:transform .3s,border-color .3s,box-shadow .3s}
+.project .media{overflow:hidden}
+.project .media img{transition:transform .5s,filter .3s}
+.project h3{transition:color .3s}
+.project .roles{transition:color .3s,border-color .3s}
+.project .media::after{content:"↗";position:absolute;top:12px;right:12px;width:40px;height:40px;border-radius:50%;
+  display:grid;place-items:center;background:var(--accent);color:#111;font:500 20px/1 var(--font);
+  opacity:0;transform:translate(-8px,8px);transition:opacity .3s,transform .3s}
+.project:hover,.project:focus-visible{border-color:var(--accent);transform:translateY(-6px);box-shadow:0 16px 32px #0009}
+.project:hover .media img,.project:focus-visible .media img{transform:scale(1.06);filter:brightness(1.1)}
+.project:hover h3,.project:focus-visible h3{color:var(--accent)}
+.project:hover .roles,.project:focus-visible .roles{color:var(--text);border-color:var(--accent)}
+.project:hover .media::after,.project:focus-visible .media::after{opacity:1;transform:none}
+.project:active{transform:translateY(-2px)}
