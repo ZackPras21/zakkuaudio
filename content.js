@@ -2,7 +2,7 @@
    EDIT THIS FILE: photo, links, text, videos, projects
    ===================================================== */
 window.SITE = {
-  photo: "assets/images/photo.jpg",          // e.g. "assets/images/photo.jpg"
+  photo: "images/photo.jpg",          // e.g. "assets/images/photo.jpg"
 
   linkedin: "https://www.linkedin.com/in/zakyprasetyas/",                             // your LinkedIn URL
   email: "zaky.tege@gmail.com",
@@ -31,9 +31,9 @@ window.SITE = {
   ],
 
   work: [
-    { title: "SVAKA : Lost Legends",          roles: ["Audio Programmer"], image: "assets/images/svaka.jpg", link: "https://store.steampowered.com/app/4295790/SVAKA_Lost_Legends/" },
-    { title: "Dhot Design : The Night Shift", roles: ["Sound Designer", "Game Composer"], image: "assets/images/dhot.png", link: "https://play.google.com/store/apps/details?id=com.arcadesindo.dhotdesignthenightshift&pcampaignid=web_share" },
-    { title: "As I Began to Dream",           roles: ["Sound Designer"], image: "assets/images/dream.jpg", link: "https://store.steampowered.com/app/2482180/As_I_Began_to_Dream/" },
-    { title: "Code Crusader",                 roles: ["Sound Designer", "Game Composer"], image: "assets/images/code-crusader.png", link: "https://nekoboyryu.itch.io/code-crusader-anti-virus-assault" },
+    { title: "SVAKA : Lost Legends",          roles: ["Audio Programmer"], image: "images/svaka.jpg", link: "https://store.steampowered.com/app/4295790/SVAKA_Lost_Legends/" },
+    { title: "Dhot Design : The Night Shift", roles: ["Sound Designer", "Game Composer"], image: "images/dhot.png", link: "https://play.google.com/store/apps/details?id=com.arcadesindo.dhotdesignthenightshift&pcampaignid=web_share" },
+    { title: "As I Began to Dream",           roles: ["Sound Designer"], image: "images/dream.jpg", link: "https://store.steampowered.com/app/2482180/As_I_Began_to_Dream/" },
+    { title: "Code Crusader",                 roles: ["Sound Designer", "Game Composer"], image: "images/code-crusader.png", link: "https://nekoboyryu.itch.io/code-crusader-anti-virus-assault" },
   ],
 };
